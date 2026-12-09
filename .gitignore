@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets — never commit keys
+.env
+*.key
+
+# Agent build notes (not part of the published starter)
+BUILD_NOTES.md
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
